@@ -1,0 +1,32 @@
+{
+ "slug": "starter",
+ "name": "My Project",
+ "title": "Project Build Tracker",
+ "description": "Shared build tracker: what the project does today, what is left in order, and who is on what.",
+ "repo": "",
+ "repo_folder_name": "My Project",
+ "artifact_url": "",
+ "tracker_home": "",
+ "updated": "",
+ "roster": [
+  {"key": "owner", "name": "Owner", "full": "Project owner", "role": "Owns the project, sets the order of work and approves every change.", "folder": "", "match": ["owner"]}
+ ],
+ "mission": {
+  "purpose": "Say in one or two sentences what this project is for and who it helps.",
+  "now": "Say what is built today and what comes next.",
+  "not": "Say what is out of scope for now, so nobody builds it by accident.",
+  "good": [
+   ["Useful", "Say how you will know it works for the people it is for."],
+   ["Simple", "Say what a new teammate should be able to do on their first day."]
+  ],
+  "done_bar": "Say what has to be true before you call the first version done.",
+  "product": "Say what the finished thing is: a set of tools, a website, a knowledge base, an app."
+ },
+ "decisions": [
+  ["2026-11-28", "Started the build tracker for this project."]
+ ],
+ "core_files": [],
+ "brief_first": "First read README.md, and AGENTS.md or CLAUDE.md if there is one.",
+ "brief_rules": "House rules: pull the main branch first and work on a branch. Open a pull request when the work is ready and say what you tested. Never put passwords, keys or customer details in the repo. Explain things in plain words.",
+ "map_intro": "Each box is one part of the project. Green is built, orange is partly built, grey is planned. Drag to move around, scroll to zoom, and click any box to see what it does and the open work there."
+}

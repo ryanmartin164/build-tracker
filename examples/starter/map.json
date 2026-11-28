@@ -1,0 +1,19 @@
+{
+ "box": {"w": 230, "h": 78},
+ "zones": [
+  {"id": "z1", "label": "People", "x": 0, "y": 0, "w": 290, "h": 300},
+  {"id": "z2", "label": "The project", "x": 340, "y": 0, "w": 290, "h": 420},
+  {"id": "z3", "label": "Keeping it current", "x": 680, "y": 0, "w": 290, "h": 420}
+ ],
+ "nodes": [
+  {"id": "team", "zone": "z1", "x": 30, "y": 60, "label": "The team", "sub": "roster in project.json", "status": "built", "what": "Everyone who works on the project. Each person gets a roster key, a role, and the folder of their copy of the repo."},
+  {"id": "board", "zone": "z1", "x": 30, "y": 180, "label": "This tracker", "sub": "the Board, Map and Mission", "status": "built", "what": "The shared page. Start hands a task to an AI builder, and Update now brings every item up to date."},
+  {"id": "repo", "zone": "z2", "x": 370, "y": 60, "label": "The repo", "sub": "GitHub", "status": "planned", "what": "Where the project's files and history live. Teammates join it on GitHub and work through pull requests."},
+  {"id": "part1", "zone": "z2", "x": 370, "y": 180, "label": "First part", "sub": "replace with your own", "status": "planned", "what": "Replace these boxes with the parts of your project, such as a knowledge base, a set of automations, or a website."},
+  {"id": "part2", "zone": "z2", "x": 370, "y": 300, "label": "Second part", "sub": "replace with your own", "status": "planned", "what": "Each box can list its files, so the open work there shows when you click it."},
+  {"id": "job", "zone": "z3", "x": 710, "y": 60, "label": "Update job", "sub": "jobs/UPDATE.md", "status": "built", "what": "Plain steps any AI builder follows: read the project's history, close what merged, add what is new."},
+  {"id": "clock", "zone": "z3", "x": 710, "y": 180, "label": "Schedule", "sub": "jobs/schedule.py", "status": "built", "what": "Runs the update job on the schedule you pick, using Task Scheduler on Windows or launchd on a Mac."},
+  {"id": "ai", "zone": "z3", "x": 710, "y": 300, "label": "AI builder", "sub": "Claude Code or another", "status": "built", "what": "Does the work. Start and Update now open it with the task written out."}
+ ],
+ "edges": [["team", "board"], ["board", "ai"], ["ai", "repo"], ["repo", "part1"], ["repo", "part2"], ["clock", "job"], ["job", "ai"], ["job", "board"]]
+}

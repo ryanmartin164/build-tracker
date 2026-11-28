@@ -1,0 +1,6 @@
+cache/
+build/
+__pycache__/
+jobs/logs/
+tracker.config.json
+.DS_Store

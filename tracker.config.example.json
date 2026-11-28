@@ -1,0 +1,12 @@
+{
+  "ai": "claude",
+  "schedule": "weekdays 7:00",
+  "projects": [
+    {
+      "name": "My Project",
+      "folder": "C:\\Users\\you\\Projects\\my-project",
+      "tracker": "tracker",
+      "artifact_url": ""
+    }
+  ]
+}
